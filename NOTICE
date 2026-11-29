@@ -64,7 +64,7 @@ superpowers
 
 mattpocock/skills
   Source:  https://github.com/mattpocock/skills (skills/engineering/, skills/productivity/)
-  Commit:  a496f5513d4a4cf889bc48e189e579f4b0bdf6aa
+  Commit:  bbadaa631c37af594e5a05c9cefacd9956136b18
   License: MIT, Copyright (c) 2026 Matt Pocock. See third-party/mattpocock-skills/LICENSE.
   Files:   plugins/pstack-extras/skills/domain-modeling, writing-for-agents, wizard,
            grill-me, grilling
