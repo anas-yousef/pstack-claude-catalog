@@ -4,7 +4,7 @@
     {
       "name": "pstack-claude",
       "repo": "https://github.com/michael-denyer/pstack-claude",
-      "commit": "a12b04786023e762f12f5de7bb5fafb8c23f8c36",
+      "commit": "12c312016126ccb7243fb2e8103580ffbb1e0dde",
       "paths": {
         "plugins/pstack/": "plugins/pstack/",
         "LICENSE": "third-party/pstack-claude/LICENSE",
@@ -43,7 +43,7 @@
     {
       "name": "mattpocock-skills",
       "repo": "https://github.com/mattpocock/skills",
-      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
       "paths": {
         "skills/engineering/domain-modeling/": "plugins/pstack-extras/skills/domain-modeling/",
         "skills/productivity/writing-for-agents/": "plugins/pstack-extras/skills/writing-for-agents/",
@@ -116,7 +116,7 @@
     {
       "name": "shadcn-ui",
       "repo": "https://github.com/shadcn-ui/ui",
-      "commit": "bfa64ff4d1cb7317d2403ecb176df6826d4caffc",
+      "commit": "28ec0d7ad085fac9a03605318684cc8faa29917b",
       "paths": {
         "skills/shadcn/": "plugins/pstack-extras/skills/shadcn/",
         "LICENSE.md": "third-party/shadcn-ui/LICENSE.md"

@@ -25,7 +25,7 @@ agent-skills substitutions after a refresh of that source.
 
 pstack-claude
   Source:  https://github.com/michael-denyer/pstack-claude (plugins/pstack/)
-  Commit:  91ab921ab92d9ccfe503c93c3524410277f012e1
+  Commit:  12c312016126ccb7243fb2e8103580ffbb1e0dde
   License: MIT, Copyright (c) 2026 Lauren Tan; port changes Copyright (c) 2026
            Michael Denyer. See third-party/pstack-claude/LICENSE and NOTICE.md.
            Skills the port took from cursor-team-kit and thermos keep those
@@ -64,7 +64,7 @@ superpowers
 
 mattpocock/skills
   Source:  https://github.com/mattpocock/skills (skills/engineering/, skills/productivity/)
-  Commit:  bbadaa631c37af594e5a05c9cefacd9956136b18
+  Commit:  f72828b1963140a33111a18bb3c4c64ebac305bc
   License: MIT, Copyright (c) 2026 Matt Pocock. See third-party/mattpocock-skills/LICENSE.
   Files:   plugins/pstack-extras/skills/domain-modeling, writing-for-agents, wizard,
            grill-me, grilling
@@ -161,7 +161,7 @@ astryx
 
 shadcn-ui/ui
   Source:  https://github.com/shadcn-ui/ui (skills/shadcn/, LICENSE.md)
-  Commit:  bfa64ff4d1cb7317d2403ecb176df6826d4caffc
+  Commit:  28ec0d7ad085fac9a03605318684cc8faa29917b
   License: MIT, Copyright (c) 2023 shadcn. See third-party/shadcn-ui/LICENSE.md.
   Files:   plugins/pstack-extras/skills/shadcn
   Changes: none. The official shadcn/ui skill (ui.shadcn.com/docs/skills),
