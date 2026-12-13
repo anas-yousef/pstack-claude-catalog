@@ -82,10 +82,10 @@ To refresh upstream content:
 2. Run `node tools/sync.mjs`. Use `--from <name>=<checkout>` to read a local checkout at the pin.
 3. Reapply the agent-skills substitutions listed in `NOTICE`, review the diff, update `NOTICE`, and commit.
 
-The sync tool preserves original extras and setup files. `plugins/pstack/` must remain identical to its upstream pin. The two Vercel extras skills are vendored as upstream ships them: upstream names the compiled react guide `REFERENCE.md`, and `web-design-guidelines` bundles its pinned guidelines at `references/command.md` and reads them without fetching from the network. `astryx/SKILL.md` carries one added scope sentence above its managed block (Astryx for visuals only; behaviour follows the Next.js docs, vercel-react-best-practices and web-design-guidelines). Astryx hashes the whole file, so it now counts as edited and `astryx init --user` leaves it alone. Reapply the sentence after a sync.
+The sync tool preserves original extras and setup files. `plugins/pstack/` must remain identical to its upstream pin. The two Vercel extras skills are vendored as upstream ships them: upstream names the compiled react guide `REFERENCE.md`, and `web-design-guidelines` bundles its pinned guidelines at `references/command.md` and reads them without fetching from the network.
 
 ## Thanks and license
 
-[Lauren Tan](https://github.com/cursor/plugins/tree/main/pstack) wrote pstack; [Michael Denyer](https://github.com/michael-denyer/pstack-claude) ported it to Claude Code. Additional skills come from Cursor, Jesse Vincent, Matt Pocock, Addy Osmani, Vercel Labs, Supabase, Meta (Astryx), and shadcn (shadcn/ui).
+[Lauren Tan](https://github.com/cursor/plugins/tree/main/pstack) wrote pstack; [Michael Denyer](https://github.com/michael-denyer/pstack-claude) ported it to Claude Code. Additional skills come from Cursor, Jesse Vincent, Matt Pocock, Addy Osmani, Vercel Labs, Supabase, and shadcn (shadcn/ui).
 
 Original work is MIT (`LICENSE`). Vendored work keeps its own MIT license; see `NOTICE`.
