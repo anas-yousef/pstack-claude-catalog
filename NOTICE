@@ -25,7 +25,7 @@ agent-skills substitutions after a refresh of that source.
 
 pstack-claude
   Source:  https://github.com/michael-denyer/pstack-claude (plugins/pstack/)
-  Commit:  12c312016126ccb7243fb2e8103580ffbb1e0dde
+  Commit:  6ebb13ae532cc41940b4b03a1034cb2bcf981fbb
   License: MIT, Copyright (c) 2026 Lauren Tan; port changes Copyright (c) 2026
            Michael Denyer. See third-party/pstack-claude/LICENSE and NOTICE.md.
            Skills the port took from cursor-team-kit and thermos keep those
@@ -56,7 +56,7 @@ cursor-team-kit
 
 superpowers
   Source:  https://github.com/obra/superpowers (skills/)
-  Commit:  22f0b463e7a5e579904dd6211a520321035526f7
+  Commit:  522986dabe61efd8bee711a6ffe30df679cf6195
   License: MIT, Copyright (c) 2025 Jesse Vincent. See third-party/superpowers/LICENSE.
   Files:   plugins/pstack-extras/skills/verification-before-completion,
            systematic-debugging, receiving-code-review
@@ -64,7 +64,7 @@ superpowers
 
 mattpocock/skills
   Source:  https://github.com/mattpocock/skills (skills/engineering/, skills/productivity/)
-  Commit:  f72828b1963140a33111a18bb3c4c64ebac305bc
+  Commit:  8497ce434abe59d36dc159ef47d46b4f84912c4f
   License: MIT, Copyright (c) 2026 Matt Pocock. See third-party/mattpocock-skills/LICENSE.
   Files:   plugins/pstack-extras/skills/domain-modeling, writing-for-agents, wizard,
            grill-me, grilling
@@ -72,16 +72,17 @@ mattpocock/skills
 
 agent-skills
   Source:  https://github.com/addyosmani/agent-skills (skills/)
-  Commit:  8bfcc1f9916f2eea55494d8c1fa7f4bde867dd9e
+  Commit:  57d90c8b288b6d87787e6451f24af6e095ef4488
   License: MIT, Copyright (c) 2025 Addy Osmani. See third-party/agent-skills/LICENSE.
   Files:   plugins/pstack-extras/skills/spec-driven-development,
            planning-and-task-breakdown, incremental-implementation,
            documentation-and-adrs, shipping-and-launch,
            doubt-driven-development, performance-optimization,
-           frontend-ui-engineering, browser-testing-with-devtools,
+           frontend-ui-engineering, browser-testing-with-devtools
+           (each with the references/ directory upstream ships inside it),
            plus plugins/pstack-extras/references/performance-checklist.md
            and accessibility-checklist.md
-  Changes: three local substitutions, so these skills point at skills this
+  Changes: four local substitutions, so these skills point at skills this
            catalog ships. A later `node tools/sync.mjs` restores the upstream
            sentences. Reapply the substitutions below before committing a
            refresh of this source.
@@ -97,42 +98,46 @@ agent-skills
            plugins/pstack/skills/tdd/SKILL.md and superpowers
            systematic-debugging at
            plugins/pstack-extras/skills/systematic-debugging/SKILL.md.
+           The accessibility checklist (references/accessibility-checklist.md,
+           and the copies under frontend-ui-engineering/references/shared and
+           shipping-and-launch/references/shared) says "Use `frontend-ui-engineering`
+           while building interfaces, and this checklist when auditing and
+           remediating them." Upstream names an accessibility-engineering
+           skill this catalog does not ship.
   Not vendored: hooks, using-agent-skills, test-driven-development,
            debugging-and-error-recovery, agent personas, commands, evals,
-           and the other skills. Upstream has no NOTICE file. Shared
-           references other than the two checklists above are not vendored,
-           so these relative links do not resolve.
-           planning-and-task-breakdown and incremental-implementation link
-           to ../../references/definition-of-done.md. shipping-and-launch
-           links to definition-of-done.md and security-checklist.md.
-           doubt-driven-development links to
-           ../../references/orchestration-patterns.md.
+           and the other skills. Upstream has no NOTICE file. Upstream ships
+           the shared references each skill links to inside that skill's
+           references/ directory, so those relative links resolve. Text that
+           names a skill this catalog does not ship (api-and-interface-design,
+           code-review-and-quality, code-simplification,
+           git-workflow-and-versioning, observability-and-instrumentation,
+           security-and-hardening, source-driven-development) stays as
+           upstream wrote it.
 
 vercel-labs/agent-skills
   Source:  https://github.com/vercel-labs/agent-skills (skills/react-best-practices/, skills/web-design-guidelines/)
-  Commit:  1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62
+  Commit:  18e8440f8e9eebe072fe1617bf19af957e942a97
   License: MIT. The skill frontmatter and the repository README say MIT.
            This commit publishes no LICENSE file, so third-party/ has no copy.
   Files:   plugins/pstack-extras/skills/vercel-react-best-practices
            (upstream skills/react-best-practices/, every file in that directory),
-           plugins/pstack-extras/skills/web-design-guidelines/SKILL.md
-  Changes: AGENTS.md is renamed REFERENCE.md without changing its bytes.
-           SKILL.md and README.md link to the renamed compiled guide so it
-           remains available on demand instead of acting as nested instructions.
-           web-design-guidelines/SKILL.md reads the pinned REFERENCE.md next to
-           it instead of fetching command.md from the upstream main branch at
-           run time. That REFERENCE.md is the next entry. Reapply the SKILL.md
-           edit after a sync.
+           plugins/pstack-extras/skills/web-design-guidelines
+           (upstream skills/web-design-guidelines/, every file in that directory)
+  Changes: none. Upstream now names the compiled guide REFERENCE.md and bundles
+           the pinned guidelines at web-design-guidelines/references/command.md,
+           so the skill does not fetch from the network at run time. That file
+           is the snapshot described in the next entry.
 
 vercel-labs/web-interface-guidelines
-  Source:  https://github.com/vercel-labs/web-interface-guidelines (command.md, LICENSE)
+  Source:  https://github.com/vercel-labs/web-interface-guidelines (LICENSE; command.md ships bundled in vercel-labs/agent-skills)
   Commit:  434b7f91364665f2f733b310ec54809bf8f37937
   License: MIT, Copyright (c) 2025 Vercel Labs. See
            third-party/web-interface-guidelines/LICENSE.
-  Files:   plugins/pstack-extras/skills/web-design-guidelines/REFERENCE.md
-           (upstream command.md, byte for byte)
-  Changes: none. command.md is renamed REFERENCE.md so the skill reads a
-           reproducible snapshot instead of the moving main branch.
+  Files:   plugins/pstack-extras/skills/web-design-guidelines/references/command.md
+           (vendored through vercel-labs/agent-skills; byte for byte the
+           command.md at this commit)
+  Changes: none.
 
 supabase/agent-skills
   Source:  https://github.com/supabase/agent-skills (skills/)
@@ -161,7 +166,7 @@ astryx
 
 shadcn-ui/ui
   Source:  https://github.com/shadcn-ui/ui (skills/shadcn/, LICENSE.md)
-  Commit:  28ec0d7ad085fac9a03605318684cc8faa29917b
+  Commit:  c666d3cf934de461faf5ebfb24717cf06ab3bbd5
   License: MIT, Copyright (c) 2023 shadcn. See third-party/shadcn-ui/LICENSE.md.
   Files:   plugins/pstack-extras/skills/shadcn
   Changes: none. The official shadcn/ui skill (ui.shadcn.com/docs/skills),

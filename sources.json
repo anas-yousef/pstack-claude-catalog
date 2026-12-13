@@ -4,7 +4,7 @@
     {
       "name": "pstack-claude",
       "repo": "https://github.com/michael-denyer/pstack-claude",
-      "commit": "12c312016126ccb7243fb2e8103580ffbb1e0dde",
+      "commit": "6ebb13ae532cc41940b4b03a1034cb2bcf981fbb",
       "paths": {
         "plugins/pstack/": "plugins/pstack/",
         "LICENSE": "third-party/pstack-claude/LICENSE",
@@ -32,7 +32,7 @@
     {
       "name": "superpowers",
       "repo": "https://github.com/obra/superpowers",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "paths": {
         "skills/verification-before-completion/": "plugins/pstack-extras/skills/verification-before-completion/",
         "skills/systematic-debugging/": "plugins/pstack-extras/skills/systematic-debugging/",
@@ -43,7 +43,7 @@
     {
       "name": "mattpocock-skills",
       "repo": "https://github.com/mattpocock/skills",
-      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
       "paths": {
         "skills/engineering/domain-modeling/": "plugins/pstack-extras/skills/domain-modeling/",
         "skills/productivity/writing-for-agents/": "plugins/pstack-extras/skills/writing-for-agents/",
@@ -56,7 +56,7 @@
     {
       "name": "agent-skills",
       "repo": "https://github.com/addyosmani/agent-skills",
-      "commit": "8bfcc1f9916f2eea55494d8c1fa7f4bde867dd9e",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "paths": {
         "skills/spec-driven-development/": "plugins/pstack-extras/skills/spec-driven-development/",
         "skills/planning-and-task-breakdown/": "plugins/pstack-extras/skills/planning-and-task-breakdown/",
@@ -75,14 +75,10 @@
     {
       "name": "vercel-agent-skills",
       "repo": "https://github.com/vercel-labs/agent-skills",
-      "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "paths": {
-        "skills/react-best-practices/AGENTS.md": "plugins/pstack-extras/skills/vercel-react-best-practices/REFERENCE.md",
-        "skills/react-best-practices/README.md": "plugins/pstack-extras/skills/vercel-react-best-practices/README.md",
-        "skills/react-best-practices/SKILL.md": "plugins/pstack-extras/skills/vercel-react-best-practices/SKILL.md",
-        "skills/react-best-practices/metadata.json": "plugins/pstack-extras/skills/vercel-react-best-practices/metadata.json",
-        "skills/react-best-practices/rules/": "plugins/pstack-extras/skills/vercel-react-best-practices/rules/",
-        "skills/web-design-guidelines/SKILL.md": "plugins/pstack-extras/skills/web-design-guidelines/SKILL.md"
+        "skills/react-best-practices/": "plugins/pstack-extras/skills/vercel-react-best-practices/",
+        "skills/web-design-guidelines/": "plugins/pstack-extras/skills/web-design-guidelines/"
       }
     },
     {
@@ -90,7 +86,6 @@
       "repo": "https://github.com/vercel-labs/web-interface-guidelines",
       "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
       "paths": {
-        "command.md": "plugins/pstack-extras/skills/web-design-guidelines/REFERENCE.md",
         "LICENSE": "third-party/web-interface-guidelines/LICENSE"
       }
     },
@@ -116,7 +111,7 @@
     {
       "name": "shadcn-ui",
       "repo": "https://github.com/shadcn-ui/ui",
-      "commit": "28ec0d7ad085fac9a03605318684cc8faa29917b",
+      "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
       "paths": {
         "skills/shadcn/": "plugins/pstack-extras/skills/shadcn/",
         "LICENSE.md": "third-party/shadcn-ui/LICENSE.md"
