@@ -1,8 +1,5 @@
 # React Best Practices
 
-This catalog stores the compiled guide as `REFERENCE.md`. The upstream contributor commands below generate `AGENTS.md`; rename that output to `REFERENCE.md` before copying it into a catalog skill.
-
-
 A structured repository for creating and maintaining React Best Practices optimized for agents and LLMs.
 
 ## Structure
@@ -13,7 +10,7 @@ A structured repository for creating and maintaining React Best Practices optimi
   - `area-description.md` - Individual rule files
 - `src/` - Build scripts and utilities
 - `metadata.json` - Document metadata (version, organization, abstract)
-- __`AGENTS.md`__ - Compiled output (generated)
+- __`REFERENCE.md`__ - Compiled output (generated)
 - __`test-cases.json`__ - Test cases for LLM evaluation (generated)
 
 ## Getting Started
@@ -23,7 +20,7 @@ A structured repository for creating and maintaining React Best Practices optimi
    pnpm install
    ```
 
-2. Build AGENTS.md from rules:
+2. Build REFERENCE.md from rules:
    ```bash
    pnpm build
    ```
@@ -52,7 +49,7 @@ A structured repository for creating and maintaining React Best Practices optimi
    - `advanced-` for Advanced Patterns (Section 8)
 3. Fill in the frontmatter and content
 4. Ensure you have clear examples with explanations
-5. Run `pnpm build` to regenerate AGENTS.md and test-cases.json
+5. Run `pnpm build` to regenerate REFERENCE.md and test-cases.json
 
 ## Rule File Structure
 
@@ -105,7 +102,7 @@ Reference: [Link](https://example.com)
 
 ## Scripts
 
-- `pnpm build` - Compile rules into AGENTS.md
+- `pnpm build` - Compile rules into REFERENCE.md
 - `pnpm validate` - Validate all rule files
 - `pnpm extract-tests` - Extract test cases for LLM evaluation
 - `pnpm dev` - Build and validate
@@ -118,7 +115,7 @@ When adding or modifying rules:
 2. Follow the `_template.md` structure
 3. Include clear bad/good examples with explanations
 4. Add appropriate tags
-5. Run `pnpm build` to regenerate AGENTS.md and test-cases.json
+5. Run `pnpm build` to regenerate REFERENCE.md and test-cases.json
 6. Rules are automatically sorted by title - no need to manage numbers!
 
 ## Acknowledgments
