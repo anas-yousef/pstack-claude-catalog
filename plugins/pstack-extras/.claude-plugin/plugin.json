@@ -1,7 +1,7 @@
 {
   "name": "pstack-extras",
-  "version": "1.4.5",
-  "description": "Skills that complement pstack. Pinned sources are cursor-team-kit, superpowers, mattpocock/skills, addyosmani/agent-skills, vercel-labs/agent-skills, and supabase/agent-skills. Original skills are build-auto, committed-browser-proof, local-supabase, legacy-critique, prd, merge-reviews, greenfield, ux-critique, and principle-follow-official-docs. /critique, /prd, /merge-reviews, /spec, and /build call those skills. greenfield runs the path from an old repo to build-auto. poteto-mode remains the entry point.",
+  "version": "1.4.6",
+  "description": "Skills that complement pstack. Pinned sources are cursor-team-kit, superpowers, mattpocock/skills, addyosmani/agent-skills, vercel-labs/agent-skills, and supabase/agent-skills. Original skills are build-auto, committed-browser-proof, local-supabase, legacy-critique, prd, merge-reviews, greenfield, ux-critique, principle-follow-official-docs, and understood-goal. /critique, /prd, /merge-reviews, /spec, and /build call those skills. greenfield runs the path from an old repo to build-auto. poteto-mode remains the entry point.",
   "commands": "./commands",
   "author": {
     "name": "Anas Yousef",
