@@ -1,7 +1,7 @@
 {
   "name": "pstack-extras",
-  "version": "1.4.6",
-  "description": "Skills that complement pstack. Pinned sources are cursor-team-kit, superpowers, mattpocock/skills, addyosmani/agent-skills, vercel-labs/agent-skills, and supabase/agent-skills. Original skills are build-auto, committed-browser-proof, local-supabase, legacy-critique, prd, merge-reviews, greenfield, ux-critique, and understood-goal. greenfield runs the path from an old repo to build-auto. poteto-mode remains the entry point. Codex loads these skills from ./skills/.",
+  "version": "1.4.7",
+  "description": "Skills that complement pstack. Pinned sources are cursor-team-kit, superpowers, mattpocock/skills, addyosmani/agent-skills, vercel-labs/agent-skills, and supabase/agent-skills. Original skills are build-auto, committed-browser-proof, local-supabase, legacy-critique, prd, merge-reviews, greenfield, ux-critique, understood-goal, and prod-observability-check. greenfield runs the path from an old repo to build-auto. poteto-mode remains the entry point. Codex loads these skills from ./skills/.",
   "author": {
     "name": "Anas Yousef",
     "url": "https://github.com/anas-yousef"
