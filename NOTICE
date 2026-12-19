@@ -14,7 +14,8 @@ plugins/pstack-extras/skills/merge-reviews/,
 plugins/pstack-extras/skills/prd/,
 plugins/pstack-extras/skills/principle-follow-official-docs/,
 plugins/pstack-extras/skills/ux-critique/,
-plugins/pstack-extras/skills/understood-goal/, profiles/, scripts/, tools/init.mjs,
+plugins/pstack-extras/skills/understood-goal/,
+plugins/pstack-extras/skills/prod-observability-check/, profiles/, scripts/, tools/init.mjs,
 tools/init.test.mjs, tools/codex-init.test.mjs, tools/headless.mjs,
 tools/sync.mjs, and tools/sync.test.mjs.
 

@@ -17,3 +17,5 @@ Follow each step's skill. Skip a step that has nothing to read.
 4. Follow `../build-auto/SKILL.md`. It implements the spec. Review and ship stay with poteto-mode.
 
 A product with no old repo starts at step 3. One harness does not need step 2.
+
+Before claiming a first production release is ready, or when shipping a new critical async or external path, follow `../prod-observability-check/SKILL.md`.
