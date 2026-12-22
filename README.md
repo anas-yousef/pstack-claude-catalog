@@ -82,6 +82,8 @@ To refresh upstream content:
 2. Run `node tools/sync.mjs`. Use `--from <name>=<checkout>` to read a local checkout at the pin.
 3. Reapply the agent-skills substitutions listed in `NOTICE`, review the diff, update `NOTICE`, and commit.
 
+Before merging an edit that changes how agents behave, see [SKILL-TRIALS.md](SKILL-TRIALS.md).
+
 The sync tool preserves original extras and setup files. `plugins/pstack/` must remain identical to its upstream pin. The two Vercel extras skills are vendored as upstream ships them: upstream names the compiled react guide `REFERENCE.md`, and `web-design-guidelines` bundles its pinned guidelines at `references/command.md` and reads them without fetching from the network.
 
 ## Thanks and license
