@@ -27,7 +27,7 @@ agent-skills substitutions after a refresh of that source.
 
 pstack-claude
   Source:  https://github.com/michael-denyer/pstack-claude (plugins/pstack/)
-  Commit:  ef14a979d2c0769e98d11ec2d45ac0a41ceaea6c
+  Commit:  7a08148e166b5a0f1596f831bfb7aa66234489c5
   License: MIT, Copyright (c) 2026 Lauren Tan; port changes Copyright (c) 2026
            Michael Denyer. See third-party/pstack-claude/LICENSE and NOTICE.md.
            Skills the port took from cursor-team-kit and thermos keep those
@@ -66,7 +66,7 @@ superpowers
 
 mattpocock/skills
   Source:  https://github.com/mattpocock/skills (skills/engineering/, skills/productivity/)
-  Commit:  6634aff3416b6cd9cc6ac825ab68349096ff35eb
+  Commit:  688f28b1fffc493a91d0d92f4a41ec1a8a853194
   License: MIT, Copyright (c) 2026 Matt Pocock. See third-party/mattpocock-skills/LICENSE.
   Files:   plugins/pstack-extras/skills/domain-modeling, writing-for-agents, wizard,
            grill-me, grilling
@@ -74,7 +74,7 @@ mattpocock/skills
 
 agent-skills
   Source:  https://github.com/addyosmani/agent-skills (skills/)
-  Commit:  6d9652ef3c1d10676d2bd61284e66c86cd3c6b41
+  Commit:  702dac3bb2282d8c88c003acb15070e21331cd08
   License: MIT, Copyright (c) 2025 Addy Osmani. See third-party/agent-skills/LICENSE.
   Files:   plugins/pstack-extras/skills/spec-driven-development,
            planning-and-task-breakdown, incremental-implementation,
