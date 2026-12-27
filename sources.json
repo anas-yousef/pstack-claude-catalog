@@ -4,7 +4,7 @@
     {
       "name": "pstack-claude",
       "repo": "https://github.com/michael-denyer/pstack-claude",
-      "commit": "ef14a979d2c0769e98d11ec2d45ac0a41ceaea6c",
+      "commit": "7a08148e166b5a0f1596f831bfb7aa66234489c5",
       "paths": {
         "plugins/pstack/": "plugins/pstack/",
         "LICENSE": "third-party/pstack-claude/LICENSE",
@@ -43,7 +43,7 @@
     {
       "name": "mattpocock-skills",
       "repo": "https://github.com/mattpocock/skills",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "paths": {
         "skills/engineering/domain-modeling/": "plugins/pstack-extras/skills/domain-modeling/",
         "skills/productivity/writing-for-agents/": "plugins/pstack-extras/skills/writing-for-agents/",
@@ -56,7 +56,7 @@
     {
       "name": "agent-skills",
       "repo": "https://github.com/addyosmani/agent-skills",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
       "paths": {
         "skills/spec-driven-development/": "plugins/pstack-extras/skills/spec-driven-development/",
         "skills/planning-and-task-breakdown/": "plugins/pstack-extras/skills/planning-and-task-breakdown/",
